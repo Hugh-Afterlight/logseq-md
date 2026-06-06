@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">Logseq-MD plugin overview</title>
+  <desc id="desc">A simplified view of the Logseq-MD draggable panel repairing a pasted Markdown table in Logseq.</desc>
+  <rect width="1200" height="720" fill="#f6f7f8"/>
+  <rect x="32" y="36" width="310" height="648" rx="8" fill="#ffffff" stroke="#d7dbe0"/>
+  <text x="56" y="84" fill="#202124" font-family="Arial, sans-serif" font-size="26" font-weight="700">Logseq-MD</text>
+  <text x="56" y="114" fill="#68707a" font-family="Arial, sans-serif" font-size="16">Version 0.1.0</text>
+  <rect x="56" y="150" width="262" height="54" rx="7" fill="#1f7a4d"/>
+  <text x="187" y="184" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="20" font-weight="700">One-click repair</text>
+  <rect x="56" y="220" width="125" height="42" rx="6" fill="#f7f8fa" stroke="#d7dbe0"/>
+  <text x="118" y="247" text-anchor="middle" fill="#202124" font-family="Arial, sans-serif" font-size="15">Current block</text>
+  <rect x="193" y="220" width="125" height="42" rx="6" fill="#f7f8fa" stroke="#d7dbe0"/>
+  <text x="256" y="247" text-anchor="middle" fill="#202124" font-family="Arial, sans-serif" font-size="15">Selected blocks</text>
+  <text x="56" y="306" fill="#68707a" font-family="Arial, sans-serif" font-size="16">Status</text>
+  <text x="166" y="306" fill="#16803c" font-family="Arial, sans-serif" font-size="16" font-weight="700">Available</text>
+  <text x="56" y="348" fill="#68707a" font-family="Arial, sans-serif" font-size="16">Last result</text>
+  <text x="166" y="348" fill="#202124" font-family="Arial, sans-serif" font-size="16" font-weight="700">success</text>
+  <rect x="56" y="382" width="262" height="160" rx="6" fill="#f4f5f7" stroke="#d7dbe0"/>
+  <text x="72" y="416" fill="#202124" font-family="Courier New, monospace" font-size="14">Repairs: tableNormalize</text>
+  <text x="72" y="444" fill="#202124" font-family="Courier New, monospace" font-size="14">Table repairs: 1</text>
+  <text x="72" y="472" fill="#202124" font-family="Courier New, monospace" font-size="14">Result: success</text>
+  <text x="72" y="500" fill="#202124" font-family="Courier New, monospace" font-size="14">Warnings: none</text>
+  <rect x="420" y="68" width="720" height="584" rx="10" fill="#ffffff" stroke="#e1e4e8"/>
+  <text x="460" y="130" fill="#202124" font-family="Arial, sans-serif" font-size="32" font-weight="700">Pasted Markdown repaired in Logseq</text>
+  <text x="460" y="180" fill="#3d434a" font-family="Arial, sans-serif" font-size="20">Before: fragmented table rows from AI paste</text>
+  <rect x="460" y="210" width="290" height="160" rx="6" fill="#fff7df" stroke="#eadca6"/>
+  <text x="485" y="250" fill="#202124" font-family="Courier New, monospace" font-size="18">|</text>
+  <text x="485" y="280" fill="#202124" font-family="Courier New, monospace" font-size="18">Type</text>
+  <text x="485" y="310" fill="#202124" font-family="Courier New, monospace" font-size="18">|</text>
+  <text x="485" y="340" fill="#202124" font-family="Courier New, monospace" font-size="18">Example</text>
+  <path d="M790 290 L850 290" stroke="#1f7a4d" stroke-width="5" stroke-linecap="round"/>
+  <path d="M834 274 L850 290 L834 306" fill="none" stroke="#1f7a4d" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="460" y="430" fill="#3d434a" font-family="Arial, sans-serif" font-size="20">After: clean Markdown table</text>
+  <rect x="460" y="462" width="620" height="118" rx="4" fill="#fbfbfc" stroke="#d7dbe0"/>
+  <line x1="460" y1="506" x2="1080" y2="506" stroke="#d7dbe0"/>
+  <line x1="460" y1="546" x2="1080" y2="546" stroke="#eef0f2"/>
+  <text x="486" y="492" fill="#202124" font-family="Arial, sans-serif" font-size="18" font-weight="700">Type</text>
+  <text x="650" y="492" fill="#202124" font-family="Arial, sans-serif" font-size="18" font-weight="700">Example</text>
+  <text x="910" y="492" fill="#202124" font-family="Arial, sans-serif" font-size="18" font-weight="700">Tool</text>
+  <text x="486" y="533" fill="#202124" font-family="Arial, sans-serif" font-size="17">Server state</text>
+  <text x="650" y="533" fill="#202124" font-family="Arial, sans-serif" font-size="17">Users, orders, API data</text>
+  <text x="910" y="533" fill="#202124" font-family="Arial, sans-serif" font-size="17">TanStack Query</text>
+  <text x="486" y="572" fill="#202124" font-family="Arial, sans-serif" font-size="17">Client state</text>
+  <text x="650" y="572" fill="#202124" font-family="Arial, sans-serif" font-size="17">Dialog, tab, form input</text>
+  <text x="910" y="572" fill="#202124" font-family="Arial, sans-serif" font-size="17">Zustand</text>
+</svg>

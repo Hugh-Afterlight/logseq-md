@@ -1,0 +1,45 @@
+{
+  "name": "logseq-md",
+  "version": "0.1.0",
+  "description": "Repair pasted Markdown source formatting in Logseq blocks.",
+  "main": "index.html",
+  "author": "Hugh",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Hugh-Afterlight/logseq-md.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Hugh-Afterlight/logseq-md/issues"
+  },
+  "homepage": "https://github.com/Hugh-Afterlight/logseq-md#readme",
+  "keywords": [
+    "logseq",
+    "logseq-plugin",
+    "markdown",
+    "paste",
+    "table"
+  ],
+  "scripts": {
+    "build": "vite build",
+    "dev": "vite build --watch",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@logseq/libs": "^0.3.3"
+  },
+  "overrides": {
+    "dompurify": "^3.4.8",
+    "lodash-es": "^4.18.1"
+  },
+  "devDependencies": {
+    "@types/node": "^25.0.0",
+    "typescript": "^6.0.3",
+    "vite": "^8.0.16",
+    "vitest": "^4.1.8"
+  },
+  "logseq": {
+    "id": "logseq-md"
+  }
+}

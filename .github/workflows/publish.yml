@@ -1,0 +1,48 @@
+name: Publish Release Zip
+
+on:
+  release:
+    types: [created]
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Validate
+        run: |
+          npm test
+          npm run typecheck
+          npm run build
+
+      - name: Package plugin
+        run: |
+          mkdir -p release/logseq-md
+          cp manifest.json release/logseq-md/
+          cp index.html release/logseq-md/
+          cp package.json release/logseq-md/
+          cp README.md release/logseq-md/
+          cp LICENSE release/logseq-md/
+          cp -R dist release/logseq-md/
+          cd release
+          zip -r logseq-md.zip logseq-md
+
+      - name: Upload release zip
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh release upload "${GITHUB_REF_NAME}" release/logseq-md.zip --clobber

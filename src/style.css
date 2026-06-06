@@ -1,0 +1,149 @@
+.logseq-md-panel {
+  box-sizing: border-box;
+  width: 100%;
+  color: var(--ls-primary-text-color, #202124);
+  background: var(--ls-primary-background-color, #ffffff);
+  border: 1px solid var(--ls-border-color, #d6d8dc);
+  border-radius: 8px;
+  box-shadow: 0 12px 28px rgb(0 0 0 / 18%);
+  font-family: var(--ls-font-family, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif);
+  overflow: hidden;
+}
+
+.logseq-md-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 16px;
+  border-bottom: 1px solid var(--ls-border-color, #d6d8dc);
+  cursor: grab;
+  user-select: none;
+}
+
+.logseq-md-dragging,
+.logseq-md-dragging * {
+  cursor: grabbing;
+  user-select: none;
+}
+
+.logseq-md-header h1 {
+  margin: 0;
+  font-size: 18px;
+  line-height: 1.3;
+}
+
+.logseq-md-header p {
+  margin: 4px 0 0;
+  color: var(--ls-secondary-text-color, #60646c);
+  font-size: 12px;
+}
+
+.logseq-md-body {
+  display: grid;
+  gap: 12px;
+  padding: 16px;
+}
+
+.quick-actions {
+  display: grid;
+  gap: 8px;
+  padding: 0 0 4px;
+}
+
+.secondary-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.status-row {
+  display: grid;
+  grid-template-columns: 120px minmax(0, 1fr);
+  gap: 10px;
+  align-items: start;
+  font-size: 13px;
+}
+
+.status-row span {
+  color: var(--ls-secondary-text-color, #60646c);
+}
+
+.status-row strong {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  font-weight: 600;
+}
+
+.status-available {
+  color: #16803c;
+}
+
+.status-warning {
+  color: #a16207;
+}
+
+.status-error {
+  color: #b42318;
+}
+
+.status-not-running {
+  color: #60646c;
+}
+
+.logseq-md-panel pre {
+  max-height: 220px;
+  margin: 4px 0 0;
+  padding: 12px;
+  overflow: auto;
+  color: var(--ls-primary-text-color, #202124);
+  background: var(--ls-secondary-background-color, #f6f7f8);
+  border: 1px solid var(--ls-border-color, #d6d8dc);
+  border-radius: 6px;
+  font-size: 12px;
+  line-height: 1.45;
+  white-space: pre-wrap;
+}
+
+.logseq-md-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  padding: 12px 16px 16px;
+}
+
+.logseq-md-panel button {
+  min-height: 32px;
+  padding: 0 10px;
+  color: var(--ls-primary-text-color, #202124);
+  background: var(--ls-secondary-background-color, #f6f7f8);
+  border: 1px solid var(--ls-border-color, #d6d8dc);
+  border-radius: 6px;
+  cursor: pointer;
+  font: inherit;
+}
+
+.logseq-md-panel .primary-action {
+  min-height: 40px;
+  color: #ffffff;
+  background: #1f7a4d;
+  border-color: #1f7a4d;
+  font-weight: 700;
+}
+
+.logseq-md-panel .primary-action:hover {
+  background: #17633e;
+}
+
+.logseq-md-panel button:disabled {
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+
+.logseq-md-panel button:hover {
+  background: var(--ls-tertiary-background-color, #eef0f2);
+}
+
+.logseq-md-panel .primary-action:hover {
+  background: #17633e;
+}

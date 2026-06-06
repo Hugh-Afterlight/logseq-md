@@ -1,0 +1,11 @@
+{
+  "id": "logseq-md",
+  "title": "Logseq-MD",
+  "description": "Repair pasted Markdown source formatting in Logseq blocks.",
+  "author": "Hugh",
+  "repo": "Hugh-Afterlight/logseq-md",
+  "icon": "",
+  "theme": false,
+  "web": false,
+  "effect": false
+}
